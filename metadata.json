@@ -1,0 +1,6 @@
+{
+  "name": "Vertex",
+  "description": "World's most advanced AI Assistant Platform featuring multimodal chat, AI agents, document AI, code interpreter, and live voice mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
